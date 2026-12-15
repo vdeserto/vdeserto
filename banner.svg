@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="12" fill="none" stroke="#30363d"/>
+  <g font-family="Impact, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-weight="700">
+    <text x="70" y="140" font-size="96" fill="#f0f6fc" letter-spacing="2">VICTOR</text>
+    <text x="70" y="235" font-size="96" fill="none" stroke="#f0f6fc" stroke-width="2" letter-spacing="2">DESERTO</text>
+  </g>
+  <rect x="355" y="120" width="140" height="6" fill="#8b5cf6"/>
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18">
+    <circle cx="76" cy="280" r="5" fill="#8b5cf6"/>
+    <text x="92" y="286" fill="#c9d1d9">Full-Stack Developer · TypeScript · Vue · Angular · Node.js</text>
+  </g>
+  <!-- abstract mark: brackets + node -->
+  <g transform="translate(900,70)" fill="none" stroke="#f0f6fc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 20 L10 90 L60 160"/>
+    <path d="M200 20 L250 90 L200 160"/>
+    <path d="M150 15 L110 165" stroke="#8b5cf6"/>
+    <circle cx="130" cy="90" r="10" fill="#8b5cf6" stroke="none"/>
+  </g>
+</svg>
