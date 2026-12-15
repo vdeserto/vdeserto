@@ -5,7 +5,7 @@
     <text x="70" y="140" font-size="96" fill="#f0f6fc" letter-spacing="2">VICTOR</text>
     <text x="70" y="235" font-size="96" fill="none" stroke="#f0f6fc" stroke-width="2" letter-spacing="2">DESERTO</text>
   </g>
-  <rect x="355" y="120" width="140" height="6" fill="#8b5cf6"/>
+  <rect x="490" y="120" width="120" height="6" fill="#8b5cf6"/>
   <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18">
     <circle cx="76" cy="280" r="5" fill="#8b5cf6"/>
     <text x="92" y="286" fill="#c9d1d9">Full-Stack Developer · TypeScript · Vue · Angular · Node.js</text>
